@@ -9,5 +9,9 @@ Bienvenu sur ce projet.
 Pourquoi faire ?! Est bien pour mettre le programme ensuite sur une raspberry et le faire vivre avec des bras articuler, des micro et cameras,...
 
 ### Informations
-Language : Python 3
-Expérience : Novice
+* Language : Python 3
+* Expérience : Novice
+
+### Recherche
+* Personne motivé
+* Programmeur tous niveau
