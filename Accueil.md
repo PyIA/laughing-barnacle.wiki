@@ -7,3 +7,5 @@ Bienvenu sur ce projet.
 * Comprendre
 
 Pourquoi faire ?! Est bien pour mettre le programme ensuite sur une raspberry et le faire vivre avec des bras articuler, des micro et cameras,...
+
+### Informations
